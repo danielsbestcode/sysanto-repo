@@ -41,7 +41,7 @@ tar xzf SYSANTO-<version>-Linux-x64.tar.gz
 ./SYSANTO-<version>/sysanto
 ```
 
-Projektdaten / Project data: `~/.local/share/sysanto/data`. Für Exporte wird Google Chrome oder Chromium benötigt. / Exports need Google Chrome or Chromium.
+Projektdaten / Project data: `~/.local/share/sysanto/data`. Für PDF-, PNG- und SVG-Export und Abbildungen in Word braucht der Rechner, auf dem SYSANTO läuft (beim Teamserver: der Server), Google Chrome, Chromium, Edge oder Brave, z. B. `sudo apt install chromium`. / PDF, PNG and SVG export and figures in Word need Google Chrome, Chromium, Edge or Brave on the computer running SYSANTO (for the team server: the server), e.g. `sudo apt install chromium`.
 
 ## Basic und Pro
 
